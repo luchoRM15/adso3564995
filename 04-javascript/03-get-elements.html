@@ -5,6 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>03-get elements</title>
     <link rel="stylesheet" href="../src/images/css/master.css">
+    <style>
+        section {
+            ul {
+                padding: 0;
+            }
+            ul li,
+            figure.animal {
+                background-color: #0006;
+                border-radius: 2px;
+                height: 25px;
+                margin: 2px auto;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 25px;
+                zoom: 2.5;
+            }
+        }
+    </style>
 </head>
 <body class="js">
     <nav class="goback">
@@ -61,6 +80,31 @@
         h4s[1].innerHTML += `<br> The first fruit is: ${fruits[0].textContent}`;
         h4s[1].innerHTML += `<br> The last fruit is: ${fruits[fruits.length-1].textContent}`;
 
+        // 03. Get Elements By Class Name
+        const paragraphs= document.getElementsByClassName('paragraph');
+        paragraphs[0].style.backgroundColor = '#f0db4f99';
+        paragraphs[1].style.backgroundColor = '#f0db4f66';
+        paragraphs[2].style.backgroundColor = '#f0db4f33';
+
+        // 04. QuerySelector | QuerySelectorAll
+        const first = document.querySelector('.first');
+        const figures = document.querySelectorAll('.animal');
+
+        first.style.backgroundColor = '#fff9';
+
+        // Long long way
+        // figures[0].style.borderRadius = '50%';
+        // figures[1].style.borderRadius = '50%';
+        // figures[2].style.borderRadius = '50%';
+
+        // Short way
+        for(i=0; i<figures.length; i++){
+            figures[i].style.borderRadius = '50%';
+        }
+
+        figures.forEach(element => {
+            element.style.borderRadius = '50%';
+        });
     </script>
 </body>
 </html>

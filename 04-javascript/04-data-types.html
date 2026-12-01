@@ -21,8 +21,62 @@
             <h3>Store and manage data using variables.</h3>
         </header>
         <section>
-            <h3 class="subtitle">Subtitle: </h3>
+            <h3 class="subtitle">Type String:    <small class="type-string"></small></h3>
+            <h3 class="subtitle">Type Number:    <small class="type-number"></small></h3>
+            <h3 class="subtitle">Type Boolean:   <small class="type-boolean"></small></h3>
+            <h3 class="subtitle">Type Null:      <small class="type-null"></small></h3>
+            <h3 class="subtitle">Type Undefined: <small class="type-undefined"></small></h3>
+            <h3 class="subtitle">Type Array:     <small class="type-array"></small></h3>
+            <h3 class="subtitle">Type Object:    <small class="type-object"></small></h3>
+            <h3 class="subtitle">Type Date:      <small class="type-date"></small></h3>
         </section>
     </main>
+    <script>
+        // Type String
+        const tString = document.querySelector('.type-string');
+        const string = 'JS is Awesome';
+        tString.innerHTML = `<br>${string} => length: ${string.length} chars.`;
+
+        // Type Number
+        const tNumber = document.querySelector('.type-number');
+        const n1 = 4;
+        const n2 = '19';
+        tNumber.innerHTML = `<br> ${n1} + ${n2} -> equals: ${n1+parseInt(n2)}.`;
+
+        // Type Boolean
+        const tBoolean = document.querySelector('.type-boolean');
+        const isTrue = (5 != 8);
+        tBoolean.innerHTML = `<br> (5 != 8) -> ${isTrue}.`;
+
+        // Type Null
+        const tNull = document.querySelector('.type-null');
+        const isActive = null;
+        tNull.innerHTML = `<br> isActive -> ${isActive}.`;
+
+        // Type Undefined
+        const tUndefined = document.querySelector('.type-undefined');
+        const isCreated = undefined;
+        tUndefined.innerHTML = `<br> isCreated -> ${isCreated}.`;
+
+        // Type Array
+        const tArray = document.querySelector('.type-array');
+        const landscapes = ['🌄','🏞️','🏙️','🏜️'];
+        tArray.innerHTML = `<br> Landscapes -> ${landscapes}.`;
+        
+        // Type Object
+        const tObject = document.querySelector('.type-object');
+        const character = {
+            name: 'Kiojuro Rengoku',
+            breath: '🔥',
+            age: 22,
+            isHashira: true
+        }
+        tObject.innerHTML = `<br> ${character.name} -> ${character.breath} -> ${character.age} -> ${character.isHashira}.`;
+
+        // Type Date
+        const tDate = document.querySelector('.type-date');
+        const today = new Date;
+        tDate.innerHTML = `<br> Number Day -> ${today.getDate()}.`;
+    </script>
 </body>
 </html>
